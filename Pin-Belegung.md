@@ -1,5 +1,6 @@
 Pin Belegung des Jestonboard Nano:
 
+```
 BOARD		PIN		TEGRA_SOC	Verwendung
 1						3.3V Motorkit
 2						5V sonar
@@ -41,3 +42,4 @@ BOARD		PIN		TEGRA_SOC	Verwendung
 38		77		DAP4_DIN	input echo sonar_7
 39						GND sonar
 40		78		DAP4_DOUT	output trigger sonar_7
+```
