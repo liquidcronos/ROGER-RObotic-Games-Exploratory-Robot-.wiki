@@ -1,1 +1,2 @@
-Welcome to the robotic_games wiki!
+![](https://github.com/liquidcronos/robotic_games/blob/master/Pictures/Roger_logo.png)
+
